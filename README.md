@@ -9,7 +9,7 @@ DIMER-oriented pipeline for **PixArt-Σ XL-2 512-MS** (`PixArt-alpha/PixArt-Sigm
 - Components: `PixArt-alpha/pixart_sigma_sdxlvae_T5_diffusers` at `2c17b4e85261cd549b4068d086b7c2ba9d468e9f` (T5-XXL encoder, tokenizer, SDXL VAE, DPM-Solver++ scheduler config); scorer `laion/CLIP-ViT-B-32-laion2B-s34B-b79K` at `1a25a446712ba5ee05982a381eed697ef9b435cf` (evaluation only)
 - Upstream weight license: **CreativeML Open RAIL++-M** (`openrail++`) for the transformer; `openrail` for the components repository; MIT for the scorer
 - Upstream task: text-to-image generation at 512 × 512 — a 28-block DiT denoising a 4-channel latent under classifier-free guidance from 300 T5 token embeddings, decoded by the SDXL VAE
-- Runtime: `diffusers==0.40.0` + `transformers==5.17.0` + `peft==0.21.0` + `torch==2.14.0` — every weight file is safetensors, **nothing is unpickled and no Hub-hosted code is executed**
+- Runtime: `diffusers==0.40.0` + `transformers==5.20.2` + `peft==0.21.0` + `torch==2.14.0` — every weight file is safetensors, **nothing is unpickled and no Hub-hosted code is executed**
 - Repository adaptation: **E2E** (bounded LoRA fine-tuning of the attention projections of all 28 blocks on captioned images, with a portable safetensors adapter)
 
 ## Two things to know before you start
