@@ -16,7 +16,7 @@ dependencies = [
   # torchaudio built for another CUDA version refuses to load (Kaggle: torch cu130 vs preinstalled torchaudio cu128)
   "torchaudio==2.11.0",
   "diffusers==0.40.0",
-  "transformers==5.17.0",
+  "transformers==5.20.2",
   "peft==0.21.0",
   # torchao is never called; peft's LoRA dispatcher raises ImportError when a hosted image preinstalls a torchao older
   # than 0.16 (Kaggle ships 0.10.0), so a supported version is pinned to make the injection deterministic there

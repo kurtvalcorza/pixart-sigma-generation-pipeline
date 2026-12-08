@@ -109,7 +109,7 @@ def test_exactly_two_kernel_cells_and_a_hash_locked_isolated_install(nb: dict) -
     lock = (ROOT / "tutorials" / "requirements-colab.lock.txt").read_text(encoding="utf-8")
     build.check_lock(build._pins(ROOT), lock)  # every pyproject pin is in the lock at the same version, every entry hashed
     # The T5 tokenizer is a SentencePiece model converted with protobuf; the T5 encoder load uses device_map (accelerate).
-    for pin in ("torch==2.14.0", "diffusers==0.40.0", "transformers==5.17.0", "peft==0.21.0", "sentencepiece==0.2.2", "protobuf==7.36.2", "accelerate==1.15.0"):
+    for pin in ("torch==2.14.0", "diffusers==0.40.0", "transformers==5.20.2", "peft==0.21.0", "sentencepiece==0.2.2", "protobuf==7.36.2", "accelerate==1.15.0"):
         assert pin in lock
 
 
